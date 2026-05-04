@@ -1,0 +1,13 @@
+📁 sonho-meulance/
+   📄 index.html
+   📄 package.json
+   📄 vite.config.js
+   📁 src/
+      📄 main.jsx
+      📄 App.jsx
+      📁 components/
+         📄 Header.jsx
+         📄 Hero.jsx
+         📄 Menu.jsx
+         📄 About.jsx
+         📄 Footer.jsx
